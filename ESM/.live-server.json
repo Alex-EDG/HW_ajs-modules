@@ -1,0 +1,8 @@
+{
+	"port": 8080,
+	"root": "src",
+	"open": true,
+	"file": "index.html",
+	"wait": 1000,
+	"logLevel": 1
+}
