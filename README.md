@@ -4,5 +4,6 @@
 
 1. Задания:
     * [Webpack](./webpack) 
-    * [Import/Export](./import_export)
+    * [Import/Export (CommonJS вариант)](./import_export_(CommonJS))
+    * [Import/Export (ESM вариант)](./import_export_(ESM))
     * [ESM (задача со звёздочкой)](./ESM)

@@ -1,4 +1,4 @@
-const  { Game, GameSavingData} = require('./game');
+const  { Game, GameSavingData } = require('./game');
 const loadGame = require('./game').readGameSaving;
 const saveGame = require('./game').writeGameSaving;
 

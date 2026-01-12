@@ -63,4 +63,8 @@ game.start();
    
 ## Документация
 
+Сборка: Webpack + plugins
+Локальный сервер: Webpack-dev-server
+Линтер: ESLint
+
 Запуск проекта 'npm start'.
